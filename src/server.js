@@ -18,7 +18,9 @@ app.use("/posts", postRoutes);
 
 const PORT = 8080;
 const server = app.listen(PORT, () => {
-    console.log(`Server running on PORT ${PORT}`)
+    if (process.env.NODE_ENV === "development") {
+        console.log(`Server running on PORT ${PORT}`);
+    }
 });
 
 
