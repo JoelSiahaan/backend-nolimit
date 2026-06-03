@@ -33,8 +33,9 @@ npm install
 
 ```env
 DATABASE_URL="mysql://user:password@localhost:3306/backend_nolimit"
-JWT_SECRET="your-secret-key"
+JWT_SECRET="Py8Z8Fmmu6fa/s7mnzsWVASO0la7xxqHYp6sOH/rvYw="
 JWT_EXPIRES_IN="7d"
+NODE_ENV="development"
 ```
 
 3. Generate Prisma Client:
